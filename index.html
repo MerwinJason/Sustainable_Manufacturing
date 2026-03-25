@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sustainable Manufacturing Hub</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <canvas id="particleCanvas"></canvas>
+
+    <div class="app-container">
+        <!-- Sidebar Navigation -->
+        <nav class="sidebar" id="sidebar">
+            <div class="sidebar-header">
+                <div class="logo">🌿 SM Hub</div>
+                <button id="sidebarClose" class="icon-btn close-btn">✕</button>
+            </div>
+            
+            <div class="user-progress" id="userProgress">
+                <div class="progress-ring-container">
+                    <svg class="progress-ring" width="60" height="60">
+                        <circle class="ring-bg" cx="30" cy="30" r="26"></circle>
+                        <circle class="ring-fill" id="overallProgressRing" cx="30" cy="30" r="26"></circle>
+                    </svg>
+                    <span class="progress-text" id="overallProgressText">0%</span>
+                </div>
+                <div class="streak-badge" id="streakBadge">🔥 0</div>
+            </div>
+
+            <ul class="nav-links">
+                <li><a href="#" class="nav-link active" data-section="dashboard">📊 Dashboard</a></li>
+                <li class="nav-header">Course Modules</li>
+                <li><a href="#" class="nav-link" data-section="session1">1. Intro to Sustainable Mfg</a></li>
+                <li><a href="#" class="nav-link" data-section="session2">2. Lean & Sust. Mfg</a></li>
+                <li><a href="#" class="nav-link" data-section="session3">3. Sust. Mfg Deep Dive</a></li>
+                <li><a href="#" class="nav-link" data-section="session4">4. MCDM - AHP</a></li>
+                <li><a href="#" class="nav-link" data-section="session5">5. Env. Measures</a></li>
+                <li><a href="#" class="nav-link" data-section="session6">6. Pollution Prevention</a></li>
+                <li><a href="#" class="nav-link" data-section="session7">7. Design for Environment</a></li>
+            </ul>
+        </nav>
+
+        <!-- Main Content Area -->
+        <main class="main-content">
+            <header class="topbar">
+                <button id="hamburger" class="icon-btn">☰</button>
+                <h1 id="pageTitle">Dashboard</h1>
+            </header>
+            
+            <div id="contentArea" class="content-scroll">
+                <!-- Content gets injected by app.js here -->
+            </div>
+        </main>
+    </div>
+
+    <!-- Modals & Overlays -->
+    <div id="notificationToast" class="toast hidden"></div>
+
+    <script src="content.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
